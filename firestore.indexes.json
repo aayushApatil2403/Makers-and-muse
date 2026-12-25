@@ -1,0 +1,9 @@
+{"indexes":[],"fieldOverrides":[
+{"collectionGroup":"users","fieldPath":"cart","indexes":[]},
+{"collectionGroup":"users","fieldPath":"address","indexes":[]},
+{"collectionGroup":"users","fieldPath":"boards","indexes":[]},
+{"collectionGroup":"orders","fieldPath":"address","indexes":[]},
+{"collectionGroup":"orders","fieldPath":"utr","indexes":[]},
+{"collectionGroup":"messages","fieldPath":"text","indexes":[]},
+{"collectionGroup":"devices","fieldPath":"token","indexes":[]}
+]}

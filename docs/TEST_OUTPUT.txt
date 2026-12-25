@@ -1,0 +1,20 @@
+✓ built in 271ms
+✔ auth, role, price and origin checks (748.269586ms)
+✔ shared cart, stale mobile update, duplicate order, privacy and manual payment (1297.998371ms)
+✔ two simultaneous checkouts for one item (2923.763403ms)
+✔ chat attachments and reported conversations (351.704351ms)
+✔ suspension takes effect (60.530115ms)
+✔ customer to artist alert and unauthorised listener (106.197648ms)
+✔ artist application, approval, listing moderation and scoped public image (274.707568ms)
+✔ staff conflict and reviewer privacy (274.567498ms)
+✔ isolated emulator recovery of a sample order and its audit event (1073.263038ms)
+✔ Firestore denies direct access even with a staff claim (2057.092549ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7035.071415
+PASS Chromium local storefront, cart, order, payment review, layouts

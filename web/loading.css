@@ -1,0 +1,68 @@
+#loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  background: radial-gradient(ellipse at center, #fffdf7, #fff7eb);
+  color: #48200f;
+  font:
+    500 clamp(25px, 5vw, 36px)/1.2 Lora,
+    Georgia,
+    serif;
+  letter-spacing: -0.035em;
+}
+#loading-screen.finished {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.18s ease-out,
+    visibility 0s 0.18s;
+}
+#loading-screen img {
+  width: min(42vw, 175px, 44vh);
+  height: auto;
+}
+#loading-screen span {
+  font:
+    600 11px/1.4 "DM Sans",
+    sans-serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #536549;
+  padding-left: 0.22em;
+}
+#loading-screen::after {
+  content: "";
+  width: 112px;
+  height: 3px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #efdbbf 33%, #bc6425 50%, #efdbbf 67%) 0%
+    50% / 300% 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #loading-screen:not(.finished) img {
+    animation: breathe 1.7s ease-in-out infinite alternate;
+  }
+  #loading-screen:not(.finished)::after {
+    animation: brushing 1.25s ease-in-out infinite alternate;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #loading-screen.finished {
+    transition: none;
+  }
+}
+@keyframes breathe {
+  to {
+    transform: translateY(-5px) scale(1.045);
+  }
+}
+@keyframes brushing {
+  to {
+    background-position: 100% 50%;
+  }
+}

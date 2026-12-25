@@ -1,0 +1,1205 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Makers & Muse",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "/api/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      },
+      "appCheck": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Firebase-AppCheck"
+      }
+    }
+  },
+  "paths": {
+    "/quote": {
+      "post": {
+        "operationId": "quote",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "gift": {
+                    "default": "None",
+                    "type": "string",
+                    "enum": ["None", "Classic", "Premium", "Luxury"]
+                  },
+                  "note": {
+                    "default": "",
+                    "type": "string",
+                    "maxLength": 250
+                  },
+                  "coupon": {
+                    "default": "",
+                    "type": "string",
+                    "maxLength": 24,
+                    "pattern": "^[A-Z0-9]*$"
+                  }
+                },
+                "required": ["gift", "note", "coupon"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/orders": {
+      "post": {
+        "operationId": "orders",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "gift": {
+                    "default": "None",
+                    "type": "string",
+                    "enum": ["None", "Classic", "Premium", "Luxury"]
+                  },
+                  "note": {
+                    "default": "",
+                    "type": "string",
+                    "maxLength": 250
+                  },
+                  "coupon": {
+                    "default": "",
+                    "type": "string",
+                    "maxLength": 24,
+                    "pattern": "^[A-Z0-9]*$"
+                  },
+                  "requestId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "total": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "gift",
+                  "note",
+                  "coupon",
+                  "requestId",
+                  "version",
+                  "total"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/payment": {
+      "post": {
+        "operationId": "payment",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  }
+                },
+                "required": ["order"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/claim": {
+      "post": {
+        "operationId": "claim",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "utr": {
+                    "type": "string",
+                    "pattern": "^\\d{12}$"
+                  }
+                },
+                "required": ["order", "utr"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/decision": {
+      "post": {
+        "operationId": "decision",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "approve": {
+                    "type": "boolean"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "amount": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "bankRef": {
+                    "type": "string",
+                    "pattern": "^\\d{12}$"
+                  }
+                },
+                "required": ["order", "approve", "reason", "amount", "bankRef"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/cancel": {
+      "post": {
+        "operationId": "cancel",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  }
+                },
+                "required": ["order"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/ship": {
+      "post": {
+        "operationId": "ship",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "stage": {
+                    "type": "string",
+                    "enum": ["preparing", "shipped", "delivered"]
+                  },
+                  "tracking": {
+                    "default": "",
+                    "type": "string",
+                    "maxLength": 100
+                  }
+                },
+                "required": ["order", "stage", "tracking"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/review": {
+      "post": {
+        "operationId": "review",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "product": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "stars": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 500
+                  }
+                },
+                "required": ["order", "product", "stars", "text"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/state": {
+      "post": {
+        "operationId": "state",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/payments": {
+      "post": {
+        "operationId": "payments",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "review",
+                      "awaiting",
+                      "rejected",
+                      "paid",
+                      "cancelled",
+                      "refunded"
+                    ]
+                  },
+                  "after": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/account": {
+      "post": {
+        "operationId": "account",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "version": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 70
+                  },
+                  "address": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "const": ""
+                      },
+                      {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 400
+                      }
+                    ]
+                  },
+                  "cart": {
+                    "maxItems": 30,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                        },
+                        "qty": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 20
+                        }
+                      },
+                      "required": ["id", "qty"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "wish": {
+                    "maxItems": 150,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                    }
+                  },
+                  "following": {
+                    "maxItems": 100,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                    }
+                  },
+                  "boards": {
+                    "maxItems": 20,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 40
+                        },
+                        "items": {
+                          "maxItems": 100,
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                          }
+                        }
+                      },
+                      "required": ["name", "items"],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": ["version"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/apply": {
+      "post": {
+        "operationId": "apply",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 70
+                  },
+                  "bio": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 600
+                  },
+                  "proof": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  }
+                },
+                "required": ["name", "bio", "proof"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/product": {
+      "post": {
+        "operationId": "product",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "product": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 90
+                  },
+                  "price": {
+                    "type": "integer",
+                    "minimum": 100,
+                    "maximum": 10000000
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  },
+                  "category": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 40
+                  },
+                  "style": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 40
+                  },
+                  "image": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 900
+                  }
+                },
+                "required": [
+                  "name",
+                  "price",
+                  "stock",
+                  "category",
+                  "style",
+                  "image",
+                  "description"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/inventory": {
+      "post": {
+        "operationId": "inventory",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "product": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "delta": {
+                    "type": "integer",
+                    "minimum": -500,
+                    "maximum": 500
+                  }
+                },
+                "required": ["product", "delta"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/moderate": {
+      "post": {
+        "operationId": "moderate",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": ["products", "artists"]
+                  },
+                  "target": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "approve": {
+                    "type": "boolean"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 250
+                  }
+                },
+                "required": ["kind", "target", "approve", "reason"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/suspend": {
+      "post": {
+        "operationId": "suspend",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "target": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "blocked": {
+                    "type": "boolean"
+                  }
+                },
+                "required": ["target", "blocked"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/coupon": {
+      "post": {
+        "operationId": "coupon",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "code": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{3,24}$"
+                  },
+                  "expires": {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  "percent": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 80
+                  },
+                  "active": {
+                    "type": "boolean"
+                  }
+                },
+                "required": ["code", "expires", "percent", "active"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/conversation": {
+      "post": {
+        "operationId": "conversation",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "artist": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  }
+                },
+                "required": ["artist"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/message": {
+      "post": {
+        "operationId": "message",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "chat": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1500
+                  },
+                  "file": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "custom": {
+                    "default": false,
+                    "type": "boolean"
+                  },
+                  "requestId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+                  }
+                },
+                "required": ["chat", "text", "custom", "requestId"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/thread": {
+      "post": {
+        "operationId": "thread",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "chat": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  }
+                },
+                "required": ["chat"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/chatAction": {
+      "post": {
+        "operationId": "chatAction",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "chat": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "action": {
+                    "type": "string",
+                    "enum": [
+                      "block",
+                      "unblock",
+                      "report",
+                      "accepted",
+                      "completed",
+                      "declined"
+                    ]
+                  }
+                },
+                "required": ["chat", "action"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/ticket": {
+      "post": {
+        "operationId": "ticket",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": ["refund", "complaint", "deletion", "correction"]
+                  },
+                  "target": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 600
+                  }
+                },
+                "required": ["kind", "target", "text"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    },
+    "/resolve": {
+      "post": {
+        "operationId": "resolve",
+        "security": [
+          {
+            "bearer": [],
+            "appCheck": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "ticket": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{1,128}$"
+                  },
+                  "result": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 300
+                  },
+                  "refunded": {
+                    "type": "boolean"
+                  }
+                },
+                "required": ["ticket", "result", "refunded"],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          },
+          "default": {
+            "description": "Error with message"
+          }
+        }
+      }
+    }
+  }
+}

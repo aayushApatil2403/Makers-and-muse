@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="390 255 825 470" width="825" height="470" role="img" aria-label="Makers and Muse">
+  <defs>
+    <linearGradient id="ink" x2=".9" y2=".4">
+      <stop stop-color="#371308"/><stop offset=".55" stop-color="#602610"/><stop offset="1" stop-color="#481808"/>
+    </linearGradient>
+    <linearGradient id="ochre" x2="1" y2=".6">
+      <stop stop-color="#a44716"/><stop offset=".6" stop-color="#dc883a"/><stop offset="1" stop-color="#b35518"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .draw {stroke-dasharray:1 1; animation:paint 1.15s ease-in-out both}
+        #ribbon .draw {animation-delay:.44s;animation-duration:.76s}
+        #love .draw {animation-delay:.91s;animation-duration:1.04s}
+        #tip {transform-origin:1060px 510px;animation:bloom .52s 1.04s both}
+      }
+      @keyframes paint {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+      @keyframes bloom {0%{transform:scale(0)} 70%{transform:scale(1.06)}100%{transform:scale(1)}}
+    </style>
+    <mask id="sweep" maskUnits="userSpaceOnUse" x="390" y="255" width="825" height="470">
+      <path class="draw" pathLength="1" stroke="white" stroke-width="76" fill="none" d="M570 692 C404 713 368 528 511 482 C707 429 728 703 912 667 Q1000 646 1076 480"/>
+    </mask>
+    <mask id="ribbon" maskUnits="userSpaceOnUse" x="390" y="255" width="825" height="470">
+      <path class="draw" pathLength="1" stroke="white" stroke-width="72" fill="none" d="M722 554 C810 545 838 446 897 457 C968 476 887 741 1221 680"/>
+    </mask>
+    <mask id="love" maskUnits="userSpaceOnUse" x="390" y="255" width="825" height="470">
+      <path class="draw" pathLength="1" stroke="white" stroke-width="64" fill="none" d="M751 442 C705 268 496 298 610 412 Q671 464 747 477 C904 419 897 294 826 293 C766 295 725 377 733 447"/>
+    </mask>
+  </defs>
+  <g fill="url(#ink)">
+    <path mask="url(#sweep)" d="M542 697 C409 711 358 551 486 481 C563 439 653 464 716 546 C837 697 957 714 1050 512 L1080 526 C983 681 843 749 712 589 C636 494 579 462 503 494 C378 548 421 695 542 697Z"/>
+    <path mask="url(#ribbon)" d="M748 551 C810 527 845 431 902 440 C968 451 953 542 988 594 L960 621 C921 572 935 481 895 474 C860 467 815 548 748 551Z M983 647 L1010 626 Q1086 710 1192 680 Q1105 736 983 647Z"/>
+    <path mask="url(#love)" d="M733 430 C710 343 634 302 605 341 C572 387 674 459 747 476 C820 454 895 316 831 308 C780 300 732 366 733 430Z M729 390 C689 287 585 282 558 337 C527 402 674 488 752 477 C823 471 924 372 889 312 C858 257 763 258 729 390Z" fill-rule="evenodd"/>
+    <g id="tip">
+      <path d="M1053 505 L1063 483 1094 498 1083 520Z"/>
+      <path fill="url(#ochre)" d="M1068 475 C1034 406 1140 409 1151 350 C1164 424 1132 479 1095 488 L1084 483 Q1079 451 1114 415 Q1074 443 1077 479Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1600 @@
+{
+  "catalog": {
+    "products": [
+      {
+        "id": "item0",
+        "owner": "artist",
+        "name": "Floral Painting",
+        "category": "Paintings",
+        "style": "Botanical",
+        "price": 249900,
+        "stock": 9,
+        "image": "/0.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544490
+      },
+      {
+        "id": "item1",
+        "owner": "artist",
+        "name": "Mandala Wall Art",
+        "category": "Wall Art",
+        "style": "Traditional",
+        "price": 129900,
+        "stock": 8,
+        "image": "/1.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544489
+      },
+      {
+        "id": "item2",
+        "owner": "artist",
+        "name": "Sandstone Vase",
+        "category": "Decor",
+        "style": "Minimal",
+        "price": 149900,
+        "stock": 9,
+        "image": "/2.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544488
+      },
+      {
+        "id": "item3",
+        "owner": "seller2",
+        "name": "Handpainted Tote",
+        "category": "Accessories",
+        "style": "Botanical",
+        "price": 79900,
+        "stock": 9,
+        "image": "/3.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544487
+      },
+      {
+        "id": "item4",
+        "owner": "seller2",
+        "name": "Meadow Gift Box",
+        "category": "Gift Boxes",
+        "style": "Pastel",
+        "price": 199900,
+        "stock": 9,
+        "image": "/4.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544486
+      },
+      {
+        "id": "item5",
+        "owner": "seller2",
+        "name": "Cotton Dreamcatcher",
+        "category": "Wall Art",
+        "style": "Boho",
+        "price": 119900,
+        "stock": 10,
+        "image": "/5.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544485
+      },
+      {
+        "id": "item6",
+        "owner": "artist",
+        "name": "Evening Tide",
+        "category": "Paintings",
+        "style": "Coastal",
+        "price": 249900,
+        "stock": 10,
+        "image": "/6.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544484
+      },
+      {
+        "id": "item7",
+        "owner": "artist",
+        "name": "Moss Glaze Mug",
+        "category": "Decor",
+        "style": "Rustic",
+        "price": 69900,
+        "stock": 8,
+        "image": "/7.webp",
+        "status": "approved",
+        "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+        "time": 1797915544483
+      }
+    ],
+    "artists": [
+      {
+        "id": "artist",
+        "name": "Aditi Kulkarni",
+        "bio": "A little bit of nature, captured in watercolour and clay."
+      },
+      {
+        "id": "seller2",
+        "name": "Rohan Mehta",
+        "bio": "Textiles, gifts and everyday objects made by hand."
+      }
+    ],
+    "reviews": [
+      {
+        "id": "4a5aa14c4252703f33f81b696182451a30e53175d3603d8d7993db865f1bc65a",
+        "product": "item3",
+        "text": "The hand-painted leaves look lovely in daylight.",
+        "stars": 5,
+        "time": 1797829144492
+      }
+    ]
+  },
+  "states": {
+    "customer": {
+      "user": {
+        "name": "Sneha Jain",
+        "role": "customer",
+        "blocked": false,
+        "version": 0,
+        "created": 1797915544489,
+        "email": "customer@example.test",
+        "phone": "+919000000000",
+        "wish": [
+          "item1",
+          "item2",
+          "item5"
+        ],
+        "address": "Demo House 12, Sample Lane, Pune 411001",
+        "following": [
+          "artist"
+        ],
+        "boards": [
+          {
+            "name": "Reading corner",
+            "items": [
+              "item1",
+              "item2"
+            ]
+          }
+        ],
+        "holds": 1,
+        "cart": [
+          {
+            "id": "item7",
+            "qty": 1
+          }
+        ],
+        "id": "customer"
+      },
+      "orders": [
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item7",
+              "qty": 1,
+              "name": "Moss Glaze Mug",
+              "price": 69900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797889624492,
+          "status": "review",
+          "subtotal": 69900,
+          "total": 69900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "id": "MM1007"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item2",
+              "qty": 1,
+              "name": "Sandstone Vase",
+              "price": 149900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797829144492,
+          "status": "paid",
+          "subtotal": 149900,
+          "total": 149900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "reviewed": 1797829204492,
+          "id": "MM1005"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item1",
+              "qty": 1,
+              "name": "Mandala Wall Art",
+              "price": 129900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "shipped",
+              "tracking": "DEMO-MM1003"
+            }
+          },
+          "time": 1797656344492,
+          "status": "paid",
+          "subtotal": 129900,
+          "total": 129900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "reviewed": 1797656404492,
+          "id": "MM1003"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item0",
+              "qty": 1,
+              "name": "Floral Painting",
+              "price": 249900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "delivered",
+              "tracking": "DEMO-MM1001"
+            }
+          },
+          "time": 1797397144492,
+          "status": "paid",
+          "subtotal": 249900,
+          "total": 249900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "reviewed": 1797397204492,
+          "id": "MM1001"
+        }
+      ],
+      "chats": [
+        {
+          "members": [
+            "customer",
+            "artist"
+          ],
+          "names": [
+            "Sneha Jain",
+            "Aditi Kulkarni"
+          ],
+          "time": 1797915484492,
+          "blocked": [],
+          "unread": "artist",
+          "request": "Could you paint the floral design in sage green for a housewarming?",
+          "stage": "pending",
+          "id": "938fd4c56161ed5a899ce73e789ccd251a1c3645e9efe7508bae090aad0ec381"
+        }
+      ],
+      "notices": [
+        {
+          "owner": "customer",
+          "text": "Your wall art has shipped.",
+          "time": 1797915544492,
+          "id": "customer"
+        }
+      ],
+      "tickets": [
+        {
+          "owner": "customer",
+          "target": "MM1003",
+          "kind": "complaint",
+          "status": "open",
+          "text": "The courier tracking has not updated since yesterday. Can you check the delivery date?",
+          "time": 1797915544492,
+          "id": "demoDelivery"
+        }
+      ],
+      "application": null,
+      "stock": [],
+      "sales": [],
+      "people": [],
+      "applications": [],
+      "products": [],
+      "coupons": [],
+      "events": []
+    },
+    "artist": {
+      "user": {
+        "name": "Aditi Kulkarni",
+        "role": "artist",
+        "blocked": false,
+        "version": 0,
+        "cart": [],
+        "wish": [],
+        "boards": [],
+        "following": [],
+        "address": "",
+        "created": 1797915544488,
+        "email": "artist@example.test",
+        "phone": "+919000000001",
+        "id": "artist"
+      },
+      "orders": [],
+      "chats": [
+        {
+          "members": [
+            "customer",
+            "artist"
+          ],
+          "names": [
+            "Sneha Jain",
+            "Aditi Kulkarni"
+          ],
+          "time": 1797915484492,
+          "blocked": [],
+          "unread": "artist",
+          "request": "Could you paint the floral design in sage green for a housewarming?",
+          "stage": "pending",
+          "id": "938fd4c56161ed5a899ce73e789ccd251a1c3645e9efe7508bae090aad0ec381"
+        }
+      ],
+      "notices": [
+        {
+          "owner": "artist",
+          "text": "New custom colour request from Sneha.",
+          "time": 1797915544492,
+          "id": "artist"
+        }
+      ],
+      "tickets": [],
+      "application": {
+        "name": "Aditi Kulkarni",
+        "bio": "A little bit of nature, captured in watercolour and clay.",
+        "status": "approved",
+        "id": "artist"
+      },
+      "stock": [
+        {
+          "owner": "artist",
+          "name": "Dusk by the Sea",
+          "description": "A small coastal print on textured paper.",
+          "category": "Paintings",
+          "style": "Coastal",
+          "stock": 4,
+          "price": 159900,
+          "image": "051541c6-3fb9-46a1-ad45-fe7d76f30f4d",
+          "status": "pending",
+          "time": 1797915544492,
+          "id": "demoPrint"
+        },
+        {
+          "name": "Floral Painting",
+          "category": "Paintings",
+          "price": 249900,
+          "style": "Botanical",
+          "owner": "artist",
+          "image": "/0.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544490,
+          "stock": 9,
+          "id": "item0"
+        },
+        {
+          "name": "Mandala Wall Art",
+          "category": "Wall Art",
+          "price": 129900,
+          "style": "Traditional",
+          "owner": "artist",
+          "image": "/1.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544489,
+          "stock": 8,
+          "id": "item1"
+        },
+        {
+          "name": "Sandstone Vase",
+          "category": "Decor",
+          "price": 149900,
+          "style": "Minimal",
+          "owner": "artist",
+          "image": "/2.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544488,
+          "stock": 9,
+          "id": "item2"
+        },
+        {
+          "name": "Evening Tide",
+          "category": "Paintings",
+          "price": 249900,
+          "style": "Coastal",
+          "owner": "artist",
+          "image": "/6.webp",
+          "stock": 10,
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544484,
+          "id": "item6"
+        },
+        {
+          "name": "Moss Glaze Mug",
+          "category": "Decor",
+          "price": 69900,
+          "style": "Rustic",
+          "owner": "artist",
+          "image": "/7.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544483,
+          "stock": 8,
+          "id": "item7"
+        }
+      ],
+      "sales": [
+        {
+          "id": "MM1005",
+          "time": 1797829144492,
+          "lines": [
+            {
+              "id": "item2",
+              "qty": 1,
+              "name": "Sandstone Vase",
+              "price": 149900,
+              "owner": "artist"
+            }
+          ],
+          "subtotal": 149900,
+          "net": 127415,
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "gift": "None",
+          "note": "",
+          "stage": "confirmed"
+        },
+        {
+          "id": "MM1004",
+          "time": 1797742744492,
+          "lines": [
+            {
+              "id": "item7",
+              "qty": 1,
+              "name": "Moss Glaze Mug",
+              "price": 69900,
+              "owner": "artist"
+            }
+          ],
+          "subtotal": 69900,
+          "net": 59415,
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "gift": "None",
+          "note": "",
+          "stage": "preparing"
+        },
+        {
+          "id": "MM1003",
+          "time": 1797656344492,
+          "lines": [
+            {
+              "id": "item1",
+              "qty": 1,
+              "name": "Mandala Wall Art",
+              "price": 129900,
+              "owner": "artist"
+            }
+          ],
+          "subtotal": 129900,
+          "net": 110415,
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "gift": "None",
+          "note": "",
+          "stage": "shipped",
+          "tracking": "DEMO-MM1003"
+        },
+        {
+          "id": "MM1001",
+          "time": 1797397144492,
+          "lines": [
+            {
+              "id": "item0",
+              "qty": 1,
+              "name": "Floral Painting",
+              "price": 249900,
+              "owner": "artist"
+            }
+          ],
+          "subtotal": 249900,
+          "net": 212415,
+          "address": "",
+          "gift": "None",
+          "note": "",
+          "stage": "delivered",
+          "tracking": "DEMO-MM1001"
+        }
+      ],
+      "people": [],
+      "applications": [],
+      "products": [],
+      "coupons": [],
+      "events": []
+    },
+    "admin": {
+      "user": {
+        "name": "Studio admin",
+        "role": "admin",
+        "blocked": false,
+        "version": 0,
+        "cart": [],
+        "wish": [],
+        "boards": [],
+        "following": [],
+        "address": "",
+        "created": 1797915544489,
+        "email": "admin@example.test",
+        "phone": "+919000000002",
+        "id": "admin"
+      },
+      "orders": [
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item1",
+              "qty": 1,
+              "name": "Mandala Wall Art",
+              "price": 129900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797898264492,
+          "status": "rejected",
+          "subtotal": 129900,
+          "total": 129900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "2673f8eb004de174aadc66149cacf53bb3dae41a5d00a0661955455337cd4362",
+          "utr": "880000001008",
+          "reviewed": 1797898324492,
+          "id": "MM1008"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item7",
+              "qty": 1,
+              "name": "Moss Glaze Mug",
+              "price": 69900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797889624492,
+          "status": "review",
+          "subtotal": 69900,
+          "total": 69900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "429821ccfcc2f42e0edb091e24c922123d3b49672fb35b32f35a0cf94c0d9988",
+          "utr": "880000001007",
+          "id": "MM1007"
+        },
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item4",
+              "qty": 1,
+              "name": "Meadow Gift Box",
+              "price": 199900,
+              "owner": "seller2"
+            }
+          ],
+          "sellers": [
+            "seller2"
+          ],
+          "fulfilment": {
+            "seller2": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797863704492,
+          "status": "awaiting",
+          "subtotal": 199900,
+          "total": 199900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "bfe5a31a46e334011412606b046bc9fe49926bbabef9869ea6aa4379528ae1fc",
+          "id": "MM1006"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item2",
+              "qty": 1,
+              "name": "Sandstone Vase",
+              "price": 149900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797829144492,
+          "status": "paid",
+          "subtotal": 149900,
+          "total": 149900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "68d1e21d468e82305ca1133f512b7fd741b9b7283e0eb89da87ace5440d7e648",
+          "utr": "880000001005",
+          "reviewed": 1797829204492,
+          "id": "MM1005"
+        },
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item7",
+              "qty": 1,
+              "name": "Moss Glaze Mug",
+              "price": 69900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "preparing"
+            }
+          },
+          "time": 1797742744492,
+          "status": "paid",
+          "subtotal": 69900,
+          "total": 69900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "969a78c25832c64a758eb11eb6e5bd8b7c7e4db69c6d977c2ae027fae36f3ea2",
+          "utr": "880000001004",
+          "reviewed": 1797742804492,
+          "id": "MM1004"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item1",
+              "qty": 1,
+              "name": "Mandala Wall Art",
+              "price": 129900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "shipped",
+              "tracking": "DEMO-MM1003"
+            }
+          },
+          "time": 1797656344492,
+          "status": "paid",
+          "subtotal": 129900,
+          "total": 129900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "e195ac9801945825987b216786bc1b7723d9c91f20c70f9d1e196d101d6a8cd9",
+          "utr": "880000001003",
+          "reviewed": 1797656404492,
+          "id": "MM1003"
+        },
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item3",
+              "qty": 1,
+              "name": "Handpainted Tote",
+              "price": 79900,
+              "owner": "seller2"
+            }
+          ],
+          "sellers": [
+            "seller2"
+          ],
+          "fulfilment": {
+            "seller2": {
+              "stage": "delivered",
+              "tracking": "DEMO-MM1002"
+            }
+          },
+          "time": 1797483544492,
+          "status": "paid",
+          "subtotal": 79900,
+          "total": 79900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "bf96b3892254bc9a3d36341b7c86b9b5c361e8c9585ad5793f32dab3fbecc5bd",
+          "utr": "880000001002",
+          "reviewed": 1797483604492,
+          "id": "MM1002"
+        },
+        {
+          "buyer": "customer",
+          "address": "Demo House 12, Sample Lane, Pune 411001",
+          "lines": [
+            {
+              "id": "item0",
+              "qty": 1,
+              "name": "Floral Painting",
+              "price": 249900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "delivered",
+              "tracking": "DEMO-MM1001"
+            }
+          },
+          "time": 1797397144492,
+          "status": "paid",
+          "subtotal": 249900,
+          "total": 249900,
+          "commission": 1500,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "requestHash": "45d4c8533020499ffc01beeb476f9c61f4ec7b401a8dcec9d700b1a893f05695",
+          "utr": "880000001001",
+          "reviewed": 1797397204492,
+          "id": "MM1001"
+        }
+      ],
+      "chats": [],
+      "notices": [
+        {
+          "owner": "admin",
+          "text": "Mira Rao submitted an artist application.",
+          "time": 1797915544492,
+          "id": "admin"
+        }
+      ],
+      "tickets": [
+        {
+          "owner": "customer",
+          "target": "MM1003",
+          "kind": "complaint",
+          "status": "open",
+          "text": "The courier tracking has not updated since yesterday. Can you check the delivery date?",
+          "time": 1797915544492,
+          "id": "demoDelivery"
+        },
+        {
+          "owner": "buyer2",
+          "target": "MM1002",
+          "kind": "refund",
+          "status": "open",
+          "text": "The tote arrived with a damaged strap. Please review the return.",
+          "time": 1797829144492,
+          "id": "demoRefund"
+        }
+      ],
+      "application": null,
+      "stock": [],
+      "sales": [],
+      "people": [
+        {
+          "id": "admin",
+          "name": "Studio admin",
+          "role": "admin",
+          "blocked": false
+        },
+        {
+          "id": "applicant",
+          "name": "Mira Rao",
+          "role": "customer",
+          "blocked": false
+        },
+        {
+          "id": "artist",
+          "name": "Aditi Kulkarni",
+          "role": "artist",
+          "blocked": false
+        },
+        {
+          "id": "buyer2",
+          "name": "Priya Sharma",
+          "role": "customer",
+          "blocked": false
+        },
+        {
+          "id": "customer",
+          "name": "Sneha Jain",
+          "role": "customer",
+          "blocked": false
+        },
+        {
+          "id": "finance",
+          "name": "Payment desk",
+          "role": "finance",
+          "blocked": false
+        },
+        {
+          "id": "seller2",
+          "name": "Rohan Mehta",
+          "role": "artist",
+          "blocked": false
+        }
+      ],
+      "applications": [
+        {
+          "name": "Mira Rao",
+          "bio": "I weave small cotton hangings using natural dyes.",
+          "status": "pending",
+          "time": 1797915544492,
+          "proof": "54006ebc-7164-4041-994a-69214a1e85ef",
+          "id": "applicant"
+        },
+        {
+          "name": "Aditi Kulkarni",
+          "bio": "A little bit of nature, captured in watercolour and clay.",
+          "status": "approved",
+          "id": "artist"
+        },
+        {
+          "name": "Rohan Mehta",
+          "bio": "Textiles, gifts and everyday objects made by hand.",
+          "status": "approved",
+          "id": "seller2"
+        }
+      ],
+      "products": [
+        {
+          "owner": "artist",
+          "name": "Dusk by the Sea",
+          "description": "A small coastal print on textured paper.",
+          "category": "Paintings",
+          "style": "Coastal",
+          "stock": 4,
+          "price": 159900,
+          "image": "051541c6-3fb9-46a1-ad45-fe7d76f30f4d",
+          "status": "pending",
+          "time": 1797915544492,
+          "id": "demoPrint"
+        },
+        {
+          "name": "Floral Painting",
+          "category": "Paintings",
+          "price": 249900,
+          "style": "Botanical",
+          "owner": "artist",
+          "image": "/0.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544490,
+          "stock": 9,
+          "id": "item0"
+        },
+        {
+          "name": "Mandala Wall Art",
+          "category": "Wall Art",
+          "price": 129900,
+          "style": "Traditional",
+          "owner": "artist",
+          "image": "/1.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544489,
+          "stock": 8,
+          "id": "item1"
+        },
+        {
+          "name": "Sandstone Vase",
+          "category": "Decor",
+          "price": 149900,
+          "style": "Minimal",
+          "owner": "artist",
+          "image": "/2.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544488,
+          "stock": 9,
+          "id": "item2"
+        },
+        {
+          "name": "Handpainted Tote",
+          "category": "Accessories",
+          "price": 79900,
+          "style": "Botanical",
+          "owner": "seller2",
+          "image": "/3.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544487,
+          "stock": 9,
+          "id": "item3"
+        },
+        {
+          "name": "Meadow Gift Box",
+          "category": "Gift Boxes",
+          "price": 199900,
+          "style": "Pastel",
+          "owner": "seller2",
+          "image": "/4.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544486,
+          "stock": 9,
+          "id": "item4"
+        },
+        {
+          "name": "Cotton Dreamcatcher",
+          "category": "Wall Art",
+          "price": 119900,
+          "style": "Boho",
+          "owner": "seller2",
+          "image": "/5.webp",
+          "stock": 10,
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544485,
+          "id": "item5"
+        },
+        {
+          "name": "Evening Tide",
+          "category": "Paintings",
+          "price": 249900,
+          "style": "Coastal",
+          "owner": "artist",
+          "image": "/6.webp",
+          "stock": 10,
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544484,
+          "id": "item6"
+        },
+        {
+          "name": "Moss Glaze Mug",
+          "category": "Decor",
+          "price": 69900,
+          "style": "Rustic",
+          "owner": "artist",
+          "image": "/7.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544483,
+          "stock": 8,
+          "id": "item7"
+        }
+      ],
+      "coupons": [
+        {
+          "code": "MUSE10",
+          "active": true,
+          "expires": 1800507544492,
+          "percent": 10,
+          "id": "MUSE10"
+        }
+      ],
+      "events": [
+        {
+          "actor": "finance",
+          "target": "MM1008",
+          "action": "rejected",
+          "time": 1797898324492,
+          "id": "MM1008"
+        },
+        {
+          "actor": "customer",
+          "target": "MM1007",
+          "action": "claim",
+          "time": 1797889684492,
+          "id": "MM1007"
+        },
+        {
+          "actor": "buyer2",
+          "target": "MM1006",
+          "action": "reserved",
+          "time": 1797863764492,
+          "id": "MM1006"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1005",
+          "action": "paid",
+          "time": 1797829204492,
+          "id": "MM1005"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1004",
+          "action": "paid",
+          "time": 1797742804492,
+          "id": "MM1004"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1003",
+          "action": "paid",
+          "time": 1797656404492,
+          "id": "MM1003"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1002",
+          "action": "paid",
+          "time": 1797483604492,
+          "id": "MM1002"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1001",
+          "action": "paid",
+          "time": 1797397204492,
+          "id": "MM1001"
+        }
+      ]
+    },
+    "finance": {
+      "user": {
+        "name": "Payment desk",
+        "role": "finance",
+        "blocked": false,
+        "version": 0,
+        "cart": [],
+        "wish": [],
+        "boards": [],
+        "following": [],
+        "address": "",
+        "created": 1797915544489,
+        "email": "finance@example.test",
+        "phone": "+919000000005",
+        "id": "finance"
+      },
+      "orders": [
+        {
+          "id": "MM1008",
+          "status": "rejected",
+          "total": 129900,
+          "time": 1797898264492,
+          "utr": "880000001008"
+        },
+        {
+          "id": "MM1007",
+          "status": "review",
+          "total": 69900,
+          "time": 1797889624492,
+          "utr": "880000001007"
+        },
+        {
+          "id": "MM1006",
+          "status": "awaiting",
+          "total": 199900,
+          "time": 1797863704492
+        },
+        {
+          "id": "MM1005",
+          "status": "paid",
+          "total": 149900,
+          "time": 1797829144492,
+          "utr": "880000001005"
+        },
+        {
+          "id": "MM1004",
+          "status": "paid",
+          "total": 69900,
+          "time": 1797742744492,
+          "utr": "880000001004"
+        },
+        {
+          "id": "MM1003",
+          "status": "paid",
+          "total": 129900,
+          "time": 1797656344492,
+          "utr": "880000001003"
+        },
+        {
+          "id": "MM1002",
+          "status": "paid",
+          "total": 79900,
+          "time": 1797483544492,
+          "utr": "880000001002"
+        },
+        {
+          "id": "MM1001",
+          "status": "paid",
+          "total": 249900,
+          "time": 1797397144492,
+          "utr": "880000001001"
+        }
+      ],
+      "chats": [],
+      "notices": [
+        {
+          "owner": "finance",
+          "text": "Payment MM1007 is ready for review.",
+          "time": 1797915544492,
+          "id": "finance"
+        }
+      ],
+      "tickets": [],
+      "application": null,
+      "stock": [],
+      "sales": [],
+      "people": [],
+      "applications": [],
+      "products": [],
+      "coupons": [],
+      "events": [
+        {
+          "actor": "finance",
+          "target": "MM1008",
+          "action": "rejected",
+          "time": 1797898324492,
+          "id": "MM1008"
+        },
+        {
+          "actor": "customer",
+          "target": "MM1007",
+          "action": "claim",
+          "time": 1797889684492,
+          "id": "MM1007"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1005",
+          "action": "paid",
+          "time": 1797829204492,
+          "id": "MM1005"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1004",
+          "action": "paid",
+          "time": 1797742804492,
+          "id": "MM1004"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1003",
+          "action": "paid",
+          "time": 1797656404492,
+          "id": "MM1003"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1002",
+          "action": "paid",
+          "time": 1797483604492,
+          "id": "MM1002"
+        },
+        {
+          "actor": "finance",
+          "target": "MM1001",
+          "action": "paid",
+          "time": 1797397204492,
+          "id": "MM1001"
+        }
+      ]
+    },
+    "seller2": {
+      "user": {
+        "name": "Rohan Mehta",
+        "role": "artist",
+        "blocked": false,
+        "version": 0,
+        "cart": [],
+        "wish": [],
+        "boards": [],
+        "following": [],
+        "address": "",
+        "created": 1797915544489,
+        "email": "seller2@example.test",
+        "phone": "+919000000004",
+        "id": "seller2"
+      },
+      "orders": [],
+      "chats": [],
+      "notices": [],
+      "tickets": [],
+      "application": {
+        "name": "Rohan Mehta",
+        "bio": "Textiles, gifts and everyday objects made by hand.",
+        "status": "approved",
+        "id": "seller2"
+      },
+      "stock": [
+        {
+          "name": "Handpainted Tote",
+          "category": "Accessories",
+          "price": 79900,
+          "style": "Botanical",
+          "owner": "seller2",
+          "image": "/3.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544487,
+          "stock": 9,
+          "id": "item3"
+        },
+        {
+          "name": "Meadow Gift Box",
+          "category": "Gift Boxes",
+          "price": 199900,
+          "style": "Pastel",
+          "owner": "seller2",
+          "image": "/4.webp",
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544486,
+          "stock": 9,
+          "id": "item4"
+        },
+        {
+          "name": "Cotton Dreamcatcher",
+          "category": "Wall Art",
+          "price": 119900,
+          "style": "Boho",
+          "owner": "seller2",
+          "image": "/5.webp",
+          "stock": 10,
+          "status": "approved",
+          "description": "Handmade in small batches. Each piece varies slightly in colour and finish.",
+          "time": 1797915544485,
+          "id": "item5"
+        }
+      ],
+      "sales": [
+        {
+          "id": "MM1002",
+          "time": 1797483544492,
+          "lines": [
+            {
+              "id": "item3",
+              "qty": 1,
+              "name": "Handpainted Tote",
+              "price": 79900,
+              "owner": "seller2"
+            }
+          ],
+          "subtotal": 79900,
+          "net": 67915,
+          "address": "",
+          "gift": "None",
+          "note": "",
+          "stage": "delivered",
+          "tracking": "DEMO-MM1002"
+        }
+      ],
+      "people": [],
+      "applications": [],
+      "products": [],
+      "coupons": [],
+      "events": []
+    },
+    "buyer2": {
+      "user": {
+        "name": "Priya Sharma",
+        "role": "customer",
+        "blocked": false,
+        "version": 0,
+        "cart": [],
+        "wish": [],
+        "boards": [],
+        "following": [],
+        "created": 1797915544489,
+        "email": "buyer2@example.test",
+        "phone": "+919000000003",
+        "address": "Test Flat 8, Example Road, Mumbai 400001",
+        "holds": 2,
+        "id": "buyer2"
+      },
+      "orders": [
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item1",
+              "qty": 1,
+              "name": "Mandala Wall Art",
+              "price": 129900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797898264492,
+          "status": "rejected",
+          "subtotal": 129900,
+          "total": 129900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "reviewed": 1797898324492,
+          "id": "MM1008"
+        },
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item4",
+              "qty": 1,
+              "name": "Meadow Gift Box",
+              "price": 199900,
+              "owner": "seller2"
+            }
+          ],
+          "sellers": [
+            "seller2"
+          ],
+          "fulfilment": {
+            "seller2": {
+              "stage": "confirmed"
+            }
+          },
+          "time": 1797863704492,
+          "status": "awaiting",
+          "subtotal": 199900,
+          "total": 199900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "id": "MM1006"
+        },
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item7",
+              "qty": 1,
+              "name": "Moss Glaze Mug",
+              "price": 69900,
+              "owner": "artist"
+            }
+          ],
+          "sellers": [
+            "artist"
+          ],
+          "fulfilment": {
+            "artist": {
+              "stage": "preparing"
+            }
+          },
+          "time": 1797742744492,
+          "status": "paid",
+          "subtotal": 69900,
+          "total": 69900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "reviewed": 1797742804492,
+          "id": "MM1004"
+        },
+        {
+          "buyer": "buyer2",
+          "address": "Test Flat 8, Example Road, Mumbai 400001",
+          "lines": [
+            {
+              "id": "item3",
+              "qty": 1,
+              "name": "Handpainted Tote",
+              "price": 79900,
+              "owner": "seller2"
+            }
+          ],
+          "sellers": [
+            "seller2"
+          ],
+          "fulfilment": {
+            "seller2": {
+              "stage": "delivered",
+              "tracking": "DEMO-MM1002"
+            }
+          },
+          "time": 1797483544492,
+          "status": "paid",
+          "subtotal": 79900,
+          "total": 79900,
+          "gift": "None",
+          "giftFee": 0,
+          "shipping": 0,
+          "discount": 0,
+          "note": "",
+          "coupon": "",
+          "reviewed": 1797483604492,
+          "id": "MM1002"
+        }
+      ],
+      "chats": [],
+      "notices": [],
+      "tickets": [
+        {
+          "owner": "buyer2",
+          "target": "MM1002",
+          "kind": "refund",
+          "status": "open",
+          "text": "The tote arrived with a damaged strap. Please review the return.",
+          "time": 1797829144492,
+          "id": "demoRefund"
+        }
+      ],
+      "application": null,
+      "stock": [],
+      "sales": [],
+      "people": [],
+      "applications": [],
+      "products": [],
+      "coupons": [],
+      "events": []
+    }
+  },
+  "threads": {
+    "938fd4c56161ed5a899ce73e789ccd251a1c3645e9efe7508bae090aad0ec381": {
+      "messages": [
+        {
+          "requestId": "35a683af-c217-4916-8ac6-3eb7f13fc34a",
+          "sender": "customer",
+          "text": "Do you take colour requests?",
+          "chat": "938fd4c56161ed5a899ce73e789ccd251a1c3645e9efe7508bae090aad0ec381",
+          "custom": false,
+          "time": 1797914824492,
+          "id": "35a683af-c217-4916-8ac6-3eb7f13fc34a"
+        },
+        {
+          "requestId": "57c8701b-fa04-4f81-ac64-d5009c07687c",
+          "sender": "artist",
+          "text": "Yes, which colours do you have in mind?",
+          "chat": "938fd4c56161ed5a899ce73e789ccd251a1c3645e9efe7508bae090aad0ec381",
+          "custom": false,
+          "time": 1797915124492,
+          "id": "57c8701b-fa04-4f81-ac64-d5009c07687c"
+        },
+        {
+          "requestId": "d61942b7-5195-4e91-8dfa-0744633587dd",
+          "sender": "customer",
+          "text": "Could you paint the floral design in sage green for a housewarming?",
+          "chat": "938fd4c56161ed5a899ce73e789ccd251a1c3645e9efe7508bae090aad0ec381",
+          "custom": true,
+          "time": 1797915484492,
+          "id": "d61942b7-5195-4e91-8dfa-0744633587dd"
+        }
+      ]
+    }
+  }
+}

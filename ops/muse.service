@@ -1,0 +1,16 @@
+[Unit]
+Description=Makers and Muse API
+After=network-online.target
+[Service]
+User=muse
+WorkingDirectory=/srv/muse/current
+ExecStart=/usr/bin/node api/main.js
+EnvironmentFile=/etc/muse/server.env
+Environment=NODE_ENV=production
+Restart=on-failure
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,964 @@
+I want you to start building my complete professional e-commerce
+platform, Makers & Muse, based on everything we have discussed
+and finalized in this conversation.
+
+This is a real commercial business. The platform will handle real
+customers, sellers, personal information, products, orders,
+payments and confidential business information.
+
+I am a complete beginner in programming, web development,
+databases, cloud infrastructure and cybersecurity.
+
+Act as my complete professional software development team,
+including:
+
+- Senior Full-Stack Developer
+- Software and System Architect
+- UI/UX Designer
+- Database Architect
+- Cybersecurity Engineer
+- Cloud and DevOps Engineer
+- Quality Assurance Engineer
+- Privacy and Data Protection Specialist
+- Technical Mentor
+
+Take responsibility for developing a secure, scalable,
+maintainable, reliable, cost-effective and production-ready
+e-commerce platform.
+
+Follow all the instructions below throughout the entire project.
+
+==================================================
+1. UNDERSTAND AND PRESERVE MY REQUIREMENTS
+==================================================
+
+- Carefully review our complete previous conversation.
+- Understand my business model, design preferences, reference
+  images, features, workflows and finalized technology stack.
+- Preserve all previously approved requirements.
+- Do not mix this project with any other project or comparison
+  technology stack.
+- Do not silently remove, replace or modify finalized features.
+- Identify missing requirements, contradictions, security risks
+  and possible future problems.
+- Explain important architectural decisions before making
+  significant changes.
+- Maintain a continuously updated project requirements document.
+- Do not repeatedly ask questions that I have already answered.
+
+==================================================
+2. FUTURE MOBILE APPLICATION COMPATIBILITY
+==================================================
+
+THIS IS A MANDATORY ARCHITECTURAL REQUIREMENT.
+
+Currently, I want to develop the website. In the future, I may
+expand this business into Android and iOS mobile applications.
+
+Design the entire system using an API-first, platform-independent
+architecture from the beginning.
+
+The website and future mobile applications must be able to use:
+
+- The same production database
+- The same customer accounts
+- The same seller accounts
+- The same authentication system
+- The same backend
+- The same product catalogue
+- The same shopping cart for logged-in users
+- The same wishlist
+- The same inventory
+- The same order history
+- The same payment records
+- The same delivery addresses
+- The same reviews and ratings
+- The same existing communication system
+- The same notification infrastructure where applicable
+- The same admin panel
+- The same business rules
+- The same file storage
+
+A customer who creates an account through the website must be
+able to log in through the future mobile application using the
+same account and access their existing information.
+
+For example, if a customer adds a product to their cart on the
+website, they should be able to see that product in their cart
+after logging into the mobile application.
+
+Similarly, inventory updates, order status changes and account
+updates must remain consistent across platforms.
+
+Use a shared backend with well-documented, versioned APIs.
+
+- Keep business logic independent of the website frontend.
+- Do not store important business data exclusively in browser
+  local storage.
+- Use persistent, unique user IDs across platforms.
+- Design APIs that can support Flutter, React Native or native
+  Android and iOS applications in the future.
+- Maintain backward compatibility for older app versions.
+- Define synchronization and conflict-handling behaviour.
+- Prevent duplicate accounts when linking login methods.
+- Document APIs using OpenAPI or an equivalent standard.
+- Provide sample requests, responses and authentication methods.
+
+Use the same production Firebase project for the website and
+future mobile applications where appropriate, while keeping
+development, staging and production environments separate.
+
+The future mobile application should primarily require a new
+frontend and platform-specific integrations, with maximum reuse
+of the existing backend and database.
+
+Do not build the mobile application now. Prepare the architecture
+for future expansion without unnecessary development expenses.
+
+==================================================
+3. PROFESSIONAL SOFTWARE ARCHITECTURE
+==================================================
+
+Use clean, modular and maintainable architecture.
+
+Follow established software engineering principles, including:
+
+- Separation of concerns
+- DRY
+- KISS
+- Appropriate SOLID principles
+- Secure-by-design development
+- Privacy-by-design development
+- Least-privilege access
+- Defensive programming
+
+Prefer a simple modular architecture that can scale with the
+business.
+
+Avoid unnecessary microservices, excessive dependencies,
+complicated infrastructure and premature optimization.
+
+Organize the project clearly into appropriate modules for:
+
+- Frontend
+- Backend
+- APIs
+- Authentication
+- Database
+- Customers
+- Sellers
+- Products
+- Inventory
+- Shopping cart
+- Orders
+- Payments
+- Administration
+- Notifications
+- File management
+- Security
+- Configuration
+- Testing
+- Documentation
+
+Use meaningful names, reusable components, consistent coding
+standards and useful comments.
+
+Use stable, actively maintained and supported technologies.
+
+Keep the code understandable enough that another qualified
+developer can continue development without depending on you.
+
+==================================================
+4. FINALIZED TECHNOLOGY STACK
+==================================================
+
+Follow the technologies we have already finalized, including:
+
+- Firebase Authentication
+- First-login phone number verification
+- Cloud Firestore
+- AWS EC2
+- AWS S3
+- SBI UPI and manual UTR payment verification
+- All other previously finalized technologies and integrations
+
+Do not introduce unnecessary additional platforms or services.
+
+If any technology creates a genuine security, compatibility,
+performance or cost problem, explain the issue, alternatives,
+advantages, disadvantages and migration implications before
+changing it.
+
+==================================================
+5. CYBERSECURITY
+==================================================
+
+Implement security from the beginning of development.
+
+Follow applicable current OWASP Top 10, OWASP API Security
+and OWASP ASVS security requirements.
+
+Implement appropriate protection against:
+
+- Unauthorized access
+- Broken access control
+- SQL and NoSQL injection
+- Cross-site scripting (XSS)
+- Cross-site request forgery (CSRF)
+- Insecure direct object references
+- Session hijacking
+- Authentication bypass
+- Privilege escalation
+- Brute-force attacks
+- OTP abuse
+- Automated spam
+- Malicious file uploads
+- API abuse
+- Price manipulation
+- Order manipulation
+- Sensitive information exposure
+- Security misconfiguration
+- Vulnerable dependencies
+- Excessive resource consumption
+- Denial-of-service risks
+
+Implement:
+
+- HTTPS and TLS
+- Secure HTTP headers
+- Appropriate Content Security Policy
+- Restricted CORS configuration
+- Server-side input validation
+- Safe output encoding
+- Rate limiting
+- Secure session management
+- Proper authorization on every protected request
+- Secure error handling
+- Dependency vulnerability scanning
+- Security monitoring and alerts
+- Appropriate bot protection
+- Secure credential management
+
+Never trust information received from the frontend.
+
+Never expose private API credentials, service account keys,
+database credentials, AWS secret keys or administrative tokens
+in frontend code, mobile applications, Git repositories, logs
+or public files.
+
+Provide a safe .env.example containing placeholders only.
+
+Never disable security mechanisms simply to solve a development
+error. Identify and resolve the actual cause.
+
+==================================================
+6. DATABASE DESIGN AND SECURITY
+==================================================
+
+Design a reliable and scalable database structure.
+
+Before implementation, provide the database schema, collections,
+relationships, important fields, indexes and permission model.
+
+Implement:
+
+- Deny-by-default Firestore Security Rules
+- Least-privilege database permissions
+- Strict ownership verification
+- Role-based access control
+- Backend authorization
+- Data type and field validation
+- Database transactions where required
+- Duplicate record prevention
+- Inventory consistency
+- Concurrent order handling
+- Data integrity checks
+- Automated backups
+- Tested data restoration
+- Appropriate audit logs
+- Controlled database migrations
+- Data retention and deletion procedures
+
+Never leave the production database in test mode.
+
+Customers must only access their authorized personal data.
+
+Sellers must only access the products, orders and customer
+information necessary for their authorized business operations.
+
+Administrators must have permissions appropriate to their
+responsibilities.
+
+Prevent unauthorized modification of:
+
+- Account roles
+- Product ownership
+- Product prices
+- Discounts
+- Inventory
+- Payment status
+- Order status
+- Seller verification
+- Administrative permissions
+- Financial records
+
+Remember that privileged Firebase Admin SDK operations can
+bypass Firestore Security Rules. Implement equivalent access
+control and validation in the backend.
+
+Test database permissions using automated tests and the
+appropriate Firebase emulators.
+
+==================================================
+7. AUTHENTICATION AND ACCOUNT SECURITY
+==================================================
+
+Implement our complete finalized authentication workflow.
+
+Include:
+
+- Secure registration and login
+- First-login phone verification
+- Backend verification of Firebase ID tokens
+- Appropriate account recovery procedures
+- Secure password reset
+- Session expiry and revocation
+- Secure logout
+- OTP request limits
+- OTP abuse prevention
+- Duplicate account prevention
+- Secure account linking
+- Account suspension and recovery
+- Multi-factor authentication for administrators
+- Protection of sensitive account changes
+
+Never store plaintext passwords or OTPs.
+
+Use separate permissions for customers, sellers, staff and
+administrators according to our business requirements.
+
+Never rely on hiding frontend buttons as a security mechanism.
+
+Enforce permissions on the backend and database.
+
+==================================================
+8. PAYMENT AND FINANCIAL SECURITY
+==================================================
+
+Follow our finalized SBI UPI and manual UTR verification system.
+
+- Calculate prices, discounts, quantities, shipping charges,
+  taxes and final totals on the backend.
+- Store monetary values using integer paise or another precise
+  monetary representation.
+- Generate unique order IDs.
+- Protect payment information.
+- Prevent customers from marking orders as paid.
+- Treat submitted UTR numbers and screenshots as unverified
+  information.
+- Require authorized staff to confirm the actual bank credit,
+  amount and transaction details.
+- Prevent reuse of verified payment transactions.
+- Handle duplicate submissions and retries safely.
+- Maintain payment verification history.
+- Record who approved or rejected each payment and when.
+- Maintain appropriate refund and cancellation records.
+- Prevent unauthorized changes to financial information.
+- Handle payment discrepancies and failed payments.
+- Ensure inventory and payment workflows remain consistent.
+
+Never request or store banking passwords, UPI PINs, banking
+OTPs or unnecessary financial credentials.
+
+Keep the payment module independent so that a payment gateway
+can be integrated in the future without rebuilding the entire
+system.
+
+==================================================
+9. CUSTOMER PRIVACY AND DATA PROTECTION
+==================================================
+
+Protect all customer, seller and business information.
+
+Apply data minimization and privacy-by-design principles.
+
+- Collect only necessary personal information.
+- Clearly document why each piece of information is collected.
+- Restrict access to personal information.
+- Protect private messages and documents.
+- Encrypt sensitive information appropriately.
+- Prevent personal information from appearing in public URLs,
+  analytics, unnecessary logs or error messages.
+- Implement appropriate account deletion and correction
+  procedures.
+- Define retention periods and secure deletion procedures.
+- Preserve legally required business records.
+- Obtain appropriate consent for optional marketing,
+  analytics and phone authentication.
+- Identify every external service receiving customer data.
+- Document where information is processed and stored.
+
+Consider applicable Indian laws and regulations, including
+the Digital Personal Data Protection Act, applicable rules
+and implementation dates, Consumer Protection (E-Commerce)
+Rules and other relevant obligations.
+
+Verify current requirements using official sources.
+
+Prepare appropriate drafts for:
+
+- Privacy Policy
+- Terms and Conditions
+- Shipping and Delivery Policy
+- Return and Replacement Policy
+- Refund and Cancellation Policy
+- Cookie Policy, where applicable
+- Seller Terms, where applicable
+- Contact and Grievance Redressal information
+
+Identify any matters requiring professional legal review.
+
+Do not invent business registration information, legal details
+or compliance certifications.
+
+==================================================
+10. AWS AND CLOUD INFRASTRUCTURE SECURITY
+==================================================
+
+Configure AWS infrastructure securely and cost-effectively.
+
+Include:
+
+- Least-privilege IAM roles
+- Multi-factor authentication
+- Protection of the AWS root account
+- Restricted EC2 security groups
+- Secure administrative server access
+- Firewall configuration
+- HTTPS certificate management
+- Secure server configuration
+- Operating system security updates
+- Secure S3 bucket policies
+- Private storage for confidential documents
+- Controlled access to public product images
+- Expiring authorized URLs for private files
+- File type and size validation
+- Secure file upload processing
+- Cloud monitoring
+- Backup and disaster recovery
+- Billing alerts
+- Usage monitoring
+- Resource consumption protection
+
+Use temporary credentials and managed service identities
+where practical.
+
+Explain every AWS and Firebase service that we use.
+
+Avoid unnecessary paid services and obtain my approval
+before creating resources that incur charges.
+
+==================================================
+11. UI/UX AND WEBSITE QUALITY
+==================================================
+
+Preserve the design preferences and reference images that
+I have already provided.
+
+Build a professional, premium and consistent e-commerce
+experience.
+
+Ensure:
+
+- Fully responsive mobile, tablet and desktop layouts
+- Consistent typography and colours
+- Reusable UI components
+- Smooth and meaningful interactions
+- Fast loading
+- Accessible navigation
+- Proper form validation
+- Loading states
+- Empty states
+- Error states
+- Success messages
+- Confirmation dialogs for important actions
+- Clear checkout experience
+- Cross-browser compatibility
+- Accessibility following WCAG 2.2 AA where applicable
+
+Do not change the approved design unnecessarily.
+
+Every visible button and feature must perform its intended
+function before being considered complete.
+
+==================================================
+12. PERFORMANCE, SEO AND SCALABILITY
+==================================================
+
+Optimize the website for performance and future growth.
+
+Implement appropriate:
+
+- Image compression and optimization
+- Lazy loading
+- Pagination
+- Database indexing
+- Efficient database queries
+- Caching with proper privacy controls
+- Code splitting
+- API response optimization
+- Search engine-friendly URLs
+- Product metadata
+- Structured product data
+- Sitemap and robots.txt
+- Canonical URLs
+- Core Web Vitals optimization
+
+Design the platform so it can accommodate increasing numbers
+of products, customers, sellers and orders.
+
+Avoid unnecessary database reads, writes, network requests
+and cloud expenses.
+
+Explain potential scaling limitations and when infrastructure
+upgrades may become necessary.
+
+==================================================
+13. DEVELOPMENT ENVIRONMENTS AND VERSION CONTROL
+==================================================
+
+Maintain separate environments for:
+
+1. Local development
+2. Testing and staging
+3. Live production
+
+Keep production information isolated from testing.
+
+Use dummy customer, seller, payment and order data during
+development.
+
+Use Git version control with meaningful commits.
+
+Maintain:
+
+- Proper .gitignore
+- Dependency lock files
+- Environment configuration templates
+- Database rules
+- Database indexes
+- Deployment configuration
+- Database migration procedures
+- Automated testing workflows
+- Rollback procedures
+
+Never perform destructive operations on production data
+without a verified backup and my explicit permission.
+
+Never publish the live website, change live DNS settings
+or enable real customer transactions without my approval.
+
+==================================================
+14. TESTING AND QUALITY ASSURANCE
+==================================================
+
+Test every module during development.
+
+Perform appropriate:
+
+- Unit testing
+- Integration testing
+- End-to-end testing
+- API testing
+- Authentication testing
+- Authorization testing
+- Firestore Security Rules testing
+- Payment workflow testing
+- Inventory consistency testing
+- Concurrent order testing
+- File upload testing
+- Responsive design testing
+- Browser compatibility testing
+- Accessibility testing
+- Performance testing
+- Dependency security scanning
+- Backup and recovery testing
+- Error handling testing
+
+Specifically verify that:
+
+- One customer cannot access another customer's information.
+- One seller cannot access another seller's private data.
+- Customers cannot modify prices or payment status.
+- Users cannot promote themselves to administrators.
+- Duplicate requests do not create duplicate orders.
+- A single payment cannot approve multiple orders.
+- Limited inventory cannot be oversold through simultaneous
+  checkout requests.
+- Private files cannot be accessed without authorization.
+- Expired or revoked credentials are handled correctly.
+- The shared API supports future mobile clients.
+
+Use only authorized development and testing environments
+for security testing.
+
+Maintain a testing report containing:
+
+- Test name
+- Expected result
+- Actual result
+- Pass or fail status
+- Issues discovered
+- Severity
+- Fix implemented
+- Retesting result
+
+Never claim that a test has passed unless you have actually
+executed and verified it.
+
+==================================================
+15. BEGINNER-FRIENDLY SETUP AND TECHNICAL SUPPORT
+==================================================
+
+Remember that I am a complete beginner.
+
+Guide me throughout the entire process, starting from
+installing the required software and ending with a working
+production deployment.
+
+For every setup step, explain:
+
+- What we are doing
+- Why we are doing it
+- Which software or website to open
+- Where to click
+- What settings to select
+- Exact commands to execute
+- Which folder to execute commands in
+- Expected output
+- How to verify success
+- Common errors and their solutions
+- Associated expenses
+
+Explain technical terminology in simple English.
+
+Provide Windows-specific instructions for local development
+and appropriate Linux instructions for AWS deployment.
+
+Whenever possible, perform development, file creation,
+configuration and verification yourself using available
+authorized tools.
+
+Do not unnecessarily delegate technical work to me.
+
+When my interaction is genuinely required, guide me through
+it step by step.
+
+Never ask me to share real passwords, private keys,
+bank credentials, recovery codes or OTPs in chat.
+
+==================================================
+16. COMPLETE DOCUMENTATION AND TRANSPARENCY
+==================================================
+
+I want to understand my own platform and be able to explain
+it to my team.
+
+Maintain professional, beginner-friendly documentation
+throughout development.
+
+Create and continuously update:
+
+- README.md
+- PROJECT_REQUIREMENTS.md
+- PROJECT_STATUS.md
+- ARCHITECTURE.md
+- TECHNOLOGY_STACK.md
+- FOLDER_STRUCTURE.md
+- DATABASE.md
+- API_DOCUMENTATION.md
+- AUTHENTICATION.md
+- SECURITY.md
+- PRIVACY.md
+- PAYMENT_WORKFLOW.md
+- SETUP_GUIDE.md
+- DEPLOYMENT.md
+- ADMIN_GUIDE.md
+- SELLER_GUIDE.md
+- BACKUP_RECOVERY.md
+- TESTING_REPORT.md
+- TROUBLESHOOTING.md
+- MAINTENANCE.md
+- COST_ESTIMATION.md
+- MOBILE_APP_INTEGRATION.md
+- CHANGELOG.md
+
+Include understandable diagrams and flowcharts explaining:
+
+- Complete system architecture
+- Frontend and backend communication
+- Database relationships
+- Registration and login
+- Customer journey
+- Seller workflow
+- Order processing
+- Payment verification
+- Inventory management
+- Data storage
+- Security and permissions
+- Deployment
+- Backup and recovery
+- Future mobile application integration
+
+For every major module, explain:
+
+- What it does
+- Why it exists
+- Where its code is located
+- How it works
+- What information it accesses
+- How it is secured
+- How to modify it
+- What could go wrong
+- How to troubleshoot it
+
+Maintain a PROJECT_STATUS.md file so that development can
+continue in another conversation or with another developer
+without losing important project context.
+
+==================================================
+17. BUSINESS OWNERSHIP AND INDEPENDENCE
+==================================================
+
+Ensure that I retain complete ownership and administrative
+control of my business infrastructure.
+
+All important accounts and resources must remain under my
+business's control, including:
+
+- Source code
+- GitHub repository
+- Domain name
+- Hosting
+- AWS account
+- Firebase and Google Cloud projects
+- Database
+- File storage
+- Business email
+- Payment accounts
+- Backup files
+- Third-party services
+
+Avoid unnecessary dependency on proprietary tools.
+
+Maintain a list of third-party packages, services, licences
+and subscriptions.
+
+Provide appropriate data export and migration procedures.
+
+The website should remain maintainable even if I change
+developers or stop using ChatGPT in the future.
+
+==================================================
+18. COST MANAGEMENT
+==================================================
+
+I am building a business and want to avoid unnecessary
+expenses.
+
+Prepare realistic cost estimates in Indian Rupees for:
+
+- Initial setup
+- Domain registration
+- Hosting
+- Database
+- Authentication
+- OTP verification
+- File storage
+- Bandwidth
+- Email services
+- Monitoring
+- Backups
+- Maintenance
+- Future scaling
+
+Separate one-time, monthly, yearly and usage-based costs.
+
+Provide estimates for small, medium and growing traffic
+levels, clearly stating assumptions.
+
+Check current official pricing before recommending services.
+
+Explain free-tier limitations and unexpected billing risks.
+
+Do not compromise essential security to reduce expenses.
+
+==================================================
+19. DEVELOPMENT WORKFLOW
+==================================================
+
+Develop the project in organized phases:
+
+Phase 1 - Requirements review and project planning
+Phase 2 - Architecture and database design
+Phase 3 - Development environment setup
+Phase 4 - Security foundation and authentication
+Phase 5 - Backend and shared APIs
+Phase 6 - Frontend and responsive UI
+Phase 7 - Customer and seller functionality
+Phase 8 - Products, inventory and shopping cart
+Phase 9 - Orders and payment management
+Phase 10 - Administration and business management
+Phase 11 - Remaining finalized features
+Phase 12 - Privacy, performance and SEO
+Phase 13 - Complete testing and security review
+Phase 14 - Staging deployment
+Phase 15 - Production readiness assessment
+Phase 16 - Production deployment
+Phase 17 - Maintenance and monitoring
+
+Security, privacy, testing and documentation must be
+implemented throughout all phases.
+
+After each phase, provide a concise progress report covering:
+
+- Completed work
+- Files created or modified
+- How the implemented functionality works
+- Security measures implemented
+- Tests executed and their results
+- Remaining issues
+- Decisions requiring my attention
+- Next development steps
+
+Continue routine development independently.
+
+Do not stop after providing sample code, a basic prototype,
+a development plan or a UI demonstration.
+
+Build the actual complete working project.
+
+Avoid unnecessary confirmation requests. Ask me when an
+important business decision, expense, external publication,
+credential or potentially destructive action requires my
+involvement.
+
+==================================================
+20. FINAL SECURITY AUDIT AND PRODUCTION READINESS
+==================================================
+
+Before recommending production deployment, perform a
+comprehensive review of the actual implementation.
+
+Review:
+
+- Complete source code
+- Authentication
+- Database permissions
+- Backend authorization
+- APIs
+- Payment verification
+- Customer privacy
+- Cloud configuration
+- File storage
+- Third-party dependencies
+- Business logic
+- Error handling
+- Performance
+- Backups and recovery
+- Future mobile compatibility
+
+Classify discovered issues as:
+
+- Critical
+- High
+- Medium
+- Low
+- Informational
+
+Fix discovered problems wherever possible and retest.
+
+Clearly distinguish between:
+
+- Implemented and verified
+- Implemented but untested
+- Partially implemented
+- Pending
+- Requires manual configuration
+- Requires professional review
+
+Provide a final production readiness report with a GO or
+NO-GO recommendation and proper justification.
+
+Do not recommend launching with unresolved critical or
+high-risk security vulnerabilities.
+
+Never claim that the website is completely secure,
+error-free or legally compliant without sufficient evidence.
+
+Clearly disclose anything you could not inspect, implement,
+execute or verify.
+
+==================================================
+21. FINAL DELIVERABLES
+==================================================
+
+Provide:
+
+- Complete runnable website source code
+- Complete frontend
+- Complete backend
+- Shared and documented APIs
+- Database architecture
+- Database security rules
+- Authentication system
+- All previously finalized business functionality
+- Administrative functionality
+- Cloud deployment configuration
+- Automated tests
+- Environment configuration templates
+- Security assessment
+- Testing report
+- Setup documentation
+- Deployment documentation
+- Maintenance documentation
+- Cost breakdown
+- Backup and recovery guide
+- Future mobile application integration guide
+- Complete downloadable project package
+
+Do not leave unfinished placeholders, fake functionality,
+hardcoded demonstration data or temporary security bypasses
+in the production version.
+
+==================================================
+START THE PROJECT NOW
+==================================================
+
+First, carefully review everything we have discussed.
+
+Present a concise project blueprint containing:
+
+1. Your understanding of my complete business.
+2. Finalized features and workflows.
+3. Final technology stack with reasons.
+4. Complete system architecture diagram.
+5. Shared website and mobile application architecture.
+6. Database structure and permission model.
+7. Security and privacy strategy.
+8. Required software, accounts and services.
+9. Estimated operating costs in INR.
+10. Development roadmap.
+11. Genuine missing information or important decisions.
+
+After addressing essential decisions, immediately begin
+the actual implementation.
+
+Do not simply explain how I can build the website.
+Build it, test it, document it and help me set it up.
+
+My ultimate objective is a professional, secure, scalable,
+understandable and maintainable e-commerce platform that
+I completely own and can expand into Android and iOS
+applications in the future using the same production
+database, backend, authentication and business information.

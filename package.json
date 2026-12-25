@@ -1,0 +1,44 @@
+{
+  "name": "makers-and-muse",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "vite build web",
+    "start": "node --env-file-if-exists=.env api/main.js",
+    "dev": "npm run build && node ops/local.js",
+    "test": "node ops/local.js test",
+    "rules": "node --test tests/rules.mjs",
+    "browser": "npm run build && node ops/local.js test browser"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1193.0",
+    "@aws-sdk/s3-request-presigner": "^3.1193.0",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/lora": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "helmet": "^9.0.0",
+    "lucide-react": "^1.94.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "supertest": "^7.3.2"
+  }
+}
